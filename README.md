@@ -8,6 +8,8 @@ I connected rclone to TorBox and immediately hit rate limits. Every library scan
 
 So I built this. I've been using it for weeks and it works well enough that I wanted to share it.
 
+Warpbox syncs cached torrents and usenet downloads only. TorBox web downloads aren't supported.
+
 ## Quick Start
 
 ### Docker Compose
